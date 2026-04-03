@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      margin-top: 100px;
+    }
+    h1 {
+      color: #fff;
+      font-size: 40px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 15px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #28a745;
+      color: white;
+    }
+    #no {
+      background-color: #dc3545;
+      color: white;
+      position: relative;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Will you be my GF? 💖</h1>
+
+<button id="yes" onclick="yesClick()">Yes ❤️</button>
+<button id="no" onmouseover="moveButton()">No 😜</button>
+
+<script>
+function yesClick() {
+  document.body.innerHTML = "<h1>Yayyy! ❤️ Love You 😍</h1>";
+}
+
+function moveButton() {
+  const btn = document.getElementById("no");
+  btn.style.position = "absolute";
+  btn.style.top = Math.random() * window.innerHeight + "px";
+  btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
